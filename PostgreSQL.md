@@ -1,0 +1,12 @@
+Docker-compose for postgreSQL : `docker-compose.yml`
+
+PosgreSQL configuration file in application : `src/main/resources/application.properties`
+
+PosgreSQL dependency in `pom.xml`
+```xml
+<dependency>
+	<groupId>org.postgresql</groupId>
+	<artifactId>postgresql</artifactId>
+	<scope>runtime</scope>
+</dependency>
+```
