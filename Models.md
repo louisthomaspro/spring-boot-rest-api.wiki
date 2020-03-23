@@ -1,4 +1,4 @@
-To use Spring Data JPA with Hibernate and create models, add `spring-boot-starter-data-jpa` dependency in `pom.xml`
+To use Spring Data JPA with Hibernate for creating models, add `spring-boot-starter-data-jpa` dependency in `pom.xml`
 
 ```xml
 <dependency>
