@@ -1,1 +1,0 @@
-The repositories are used to access the stores and products from the database.
