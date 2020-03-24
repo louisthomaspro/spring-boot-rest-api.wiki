@@ -2,7 +2,7 @@ Docker-compose for postgreSQL : `docker-compose.yml`
 
 PosgreSQL configuration file in application : `src/main/resources/application.properties`
 
-PosgreSQL dependency in `pom.xml`
+To use PosgreSQL, `postgresql` dependency is necessary in `pom.xml`
 ```xml
 <dependency>
 	<groupId>org.postgresql</groupId>
