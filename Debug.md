@@ -1,4 +1,4 @@
-Add in `pow.xml`
+Add the following dependency in `pow.xml`
 
 ```xml
 <dependency>
@@ -8,3 +8,5 @@ Add in `pow.xml`
 	<optional>true</optional>
 </dependency>
 ```
+
+Then you can add breakpoints
